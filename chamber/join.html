@@ -20,9 +20,9 @@
     <link rel="stylesheet" href="./styles/larger.css">
     <script src="./scripts/date.js" defer></script>
     <script src="./scripts/navigation.js" defer></script>
-    <script src="./scripts/directory.js" defer></script>
     <script src="./scripts/darkscreen.js" defer></script>
     <script src="./scripts/membershipmodals.js" defer></script>
+    <script src="./scripts/formtimestamp.js" defer></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,13 +51,16 @@
         <h1>Join Us</h1>
         <form action="./thankyou.html" method="get">
             <h2>Membership Application Form</h2>
-            <label>First Name: <input type="text" name="first-name" id="first-name" autocomplete="John"
+            <label>First Name: <input type="text" name="first" id="first" autocomplete="given-name" placeholder="John"
                     required></label>
-            <label>Last Name: <input type="text" name="last-name" id="last-name" autocomplete="Smith" required></label>
-            <label>Organizational Title: <input type="text" name="organizational-title" id="organizational-title"
-                    autocomplete="organization-title"></label>
-            <label>Email: <input type="email" required name="email" autocomplete="johnsmith@gmail.com"></label>
-            <label>Phone Number: <input type="number" name="phone-number" id="phone-number" required></label>
+            <label>Last Name: <input type="text" name="last" id="last" autocomplete="family-name" required
+                    placeholder="Smith"></label>
+            <label>Organizational Title: <input type="text" name="title" id="title" autocomplete="organization-title"
+                    pattern="[A-Za-z \-]{7,}"></label>
+            <label>Email: <input type="email" required name="email" autocomplete="email"
+                    placeholder="johnsmith@website.com"></label>
+            <label>Phone Number: <input type="tel" name="phone" id="phone" required autocomplete="tel-national"
+                    placeholder="222-888-5555"></label>
             <label>Business/Organization's Name: <input type="text" required name="organization" id="organization"
                     autocomplete="organization"></label>
             <fieldset>
@@ -72,8 +75,8 @@
                     Membership</label>
             </fieldset>
             <label>Description: <textarea name="description" id="description"
-                    autocomplete="Describe your company or Organization" rows="4" cols="50"></textarea></label>
-            <input type="hidden" name="timestamp" id="timestamp">
+                    placeholder="Describe your company or Organization" rows="4" cols="50"></textarea></label>
+            <input type="hidden" name="timestamp" id="timestamp" value="1/1/1">
             <button type="submit">Get Membership</button>
         </form>
         <div>
