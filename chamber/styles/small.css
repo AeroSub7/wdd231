@@ -280,6 +280,7 @@ fieldset {
 #join-page section {
     text-align: center;
     margin: 2rem;
+    animation: fadeIn 3s ease;
 }
 
 input:required {
@@ -293,6 +294,20 @@ input:focus {
 
 input:required:valid {
     border-left-color: var(--primary-color);
+}
+
+
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        scale: 1.3;
+    }
+
+    100% {
+        opacity: 1;
+        scale: 1;
+    }
 }
 
 /* Thank you page */
