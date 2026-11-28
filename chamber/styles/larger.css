@@ -60,6 +60,14 @@
         grid-column: 3/4;
     }
 
+    #join-page {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #join-page h1 {
+        grid-column: 1/3;
+    }
 
     footer {
         display: grid;
