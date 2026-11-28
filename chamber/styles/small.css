@@ -283,6 +283,10 @@ fieldset {
     animation: fadeIn 3s ease;
 }
 
+#join-page button {
+    margin: 1rem;
+}
+
 input:required {
     border-left-color: #d70000;
 }
@@ -308,6 +312,24 @@ input:required:valid {
         opacity: 1;
         scale: 1;
     }
+}
+
+dialog {
+    text-align: left;
+}
+
+dialog button {
+    position: absolute;
+    top: 2.2rem;
+    right: .7rem;
+    padding: .5rem 1rem;
+    border: 1px solid rgb(0 0 0 / 10%);
+    border-radius: 5px;
+}
+
+dialog h3 {
+    background-color: var(--background-color);
+    padding: 1.5rem;
 }
 
 /* Thank you page */
