@@ -12,7 +12,7 @@
     <meta property="og:description"
         content="This is a fake join page for the Meridian Chamber of Commerce Created by Eric Johnson to learn how to make a website for WDD 231.">
     <meta property="og:image" content="https://aerosub7.github.io/wdd231/chamber/images/directory.png">
-    <meta property="og:url" content="https://aerosub7.github.io/wdd231/chamber/directory.html">
+    <meta property="og:url" content="https://aerosub7.github.io/wdd231/chamber/join.html">
 
     <link rel="icon" href="./images/favicon.ico">
     <link rel="stylesheet" href="./styles/normalize.css">
@@ -33,7 +33,7 @@
 
 <body>
     <header>
-        <img src="./images/favicon.ico" alt="Site Logo" width="24px" height="24px">
+        <img src="./images/favicon.ico" alt="Site Logo" width="24" height="24">
         <span>Meridian Chamber of Commerce</span>
 
         <button id="ham-btn" class="hamburger" aria-label="Navigation Menu"></button>
@@ -44,25 +44,25 @@
             <li><a href="./index.html">Home</a></li>
             <li><a href="#">Discover</a></li>
             <li><a href="./directory.html">Directory</a></li>
-            <li class="current" aria-current="page"><a href="#">Join</a></li>
+            <li class="current" aria-current="page"><a href="./join.html">Join</a></li>
         </ul>
     </nav>
     <main id="join-page">
         <h1>Join Us</h1>
-        <form action="./thankyou.html" method="get">
+        <form action="thankyou.html" method="get">
             <h2>Membership Application Form</h2>
             <label>First Name: <input type="text" name="first" id="first" autocomplete="given-name" placeholder="John"
-                    required></label>
+                    required title="What is your First Name?"></label>
             <label>Last Name: <input type="text" name="last" id="last" autocomplete="family-name" required
-                    placeholder="Smith"></label>
+                    placeholder="Smith" title="What is your last name?"></label>
             <label>Organizational Title: <input type="text" name="title" id="title" autocomplete="organization-title"
-                    pattern="[A-Za-z \-]{7,}"></label>
+                    pattern="[A-Za-z \-]{7,}" title="What is your position in the company?"></label>
             <label>Email: <input type="email" required name="email" autocomplete="email"
-                    placeholder="johnsmith@website.com"></label>
-            <label>Phone Number: <input type="tel" name="phone" id="phone" required autocomplete="tel-national"
-                    placeholder="222-888-5555"></label>
+                    placeholder="johnsmith@website.com" title="What is your Email?"></label>
+            <label>Phone Number: <input type="tel" name="phone" id="phone" required autocomplete="tel"
+                    placeholder="222-888-5555" title="What is your phone number?"></label>
             <label>Business/Organization's Name: <input type="text" required name="organization" id="organization"
-                    autocomplete="organization"></label>
+                    autocomplete="organization" title="What is Your Organization's Name?"></label>
             <fieldset>
                 <legend>Membership Level</legend>
                 <label><input type="radio" value="np" name="membership-level" id="membership-np">Non Profit
@@ -75,7 +75,8 @@
                     Membership</label>
             </fieldset>
             <label>Description: <textarea name="description" id="description"
-                    placeholder="Describe your company or Organization" rows="4" cols="50"></textarea></label>
+                    placeholder="Describe your company or Organization" rows="4" cols="50"
+                    title="What is it that your company does?"></textarea></label>
             <input type="hidden" name="timestamp" id="timestamp" value="1/1/1">
             <button type="submit">Get Membership</button>
         </form>
@@ -186,15 +187,15 @@
             <p>(223) 555-2300</p>
         </div>
         <div class="social-media">
-            <a href="https://github.com/AeroSub7/wdd231"><img src="./images/github.svg" alt="Github Profile"
-                    width="48px" height="48px"></a>
+            <a href="https://github.com/AeroSub7/wdd231"><img src="./images/github.svg" alt="Github Profile" width="48"
+                    height="48"></a>
             <a href="www.linkedin.com/in/eric-johnson-2b090284"><img src="./images/linkedin.svg" alt="Linkedin Profile"
-                    width="48px" height="48px"></a>
+                    width="48" height="48"></a>
             <a
                 href="https://teams.microsoft.com/l/channel/19%3A796ed8b2d45a483eab0889dd1f4e4b23%40thread.tacv2/WDD%20231%20Team%2003%20-%20Wednesdays%201700%20UTC?groupId=c0d7c79e-0760-43b8-b6b8-b764e11ff74a&tenantId=42804ae1-d2e9-40b7-a4a3-45811234298b"><img
                     src="images/microsoft-teams.svg" alt="Teams Group" width="48px" height="48px"></a>
             <a href="www.youtube.com/aerosub3896"><img src="./images/youtube.svg" alt="Youtube Profile" width="48"
-                    height="48px"></a>
+                    height="48"></a>
         </div>
         <div>
             <p>WDD 231 Class Project</p>
