@@ -41,20 +41,20 @@ function makeCard(items) {
 makeCard(itemsOfInterest);
 
 const today = Date.now();
-const theDateToday = new Date();
-const message = document.querySelector('#welcome')
+const lastVisit = localStorage.getItem("lastvisit");
+const message = document.querySelector('#welcome');
 // milliseconds to days constant = 1000 ms/s * 60 s/m * 60 m/h * 24 h/day
 const msToDays = 86400000;
-if (!localStorage.getItem("lastvisit")) {
+if (!lastvisit) {
     localStorage.setItem("lastvisit", today);
     message.innerHTML = "Welcome! let us know if you have any questions.";
 }
-else if (((Date.now() - localStorage.getItem("lastvisit")) / msToDays) < 1) {
+else if (((today - lastVisit) / msToDays) < 1) {
     localStorage.setItem("lastvisit", today);
     message.innerHTML = "Back so soon! Awesome!";
 }
 else {
-    let days = Math.floor(((Date.now() - localStorage.getItem("lastvisit")) / msToDays))
+    let days = Math.floor(((today - lastVisit) / msToDays))
     if (days == 1) {
         message.innerHTML = `You last visited ${days} day ago.`;
     }
