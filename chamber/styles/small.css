@@ -337,6 +337,60 @@ dialog h3 {
     text-align: center;
 }
 
+/* Discover */
+.discover section {
+    display: grid;
+
+    grid-template-areas:
+        "name"
+        "photograph"
+        "description"
+        "location"
+        "learnmore"
+}
+
+.discover h2 {
+    grid-area: name;
+}
+
+.discover .description {
+    grid-area: description;
+}
+
+.discover .address {
+    grid-area: location;
+}
+
+.discover figure {
+    grid-area: photograph;
+    place-self: center;
+}
+
+.discover section img {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+}
+
+.discover button {
+    display: block;
+    margin: 0 auto;
+    width: 95%;
+    box-sizing: border-box;
+    grid-area: learnmore;
+    padding: .5rem;
+    max-height: 2.5rem;
+    align-self: end;
+}
+
+.discover a {
+    padding: .5rem 35%;
+    width: 100%;
+}
+
+
 footer {
     display: flex;
     flex-direction: column;

@@ -74,4 +74,24 @@
         grid-template-columns: 1.5fr 1fr 1.5fr;
         padding: 1rem;
     }
+
+    .discover section {
+        grid-template-areas:
+            "photograph name"
+            "photograph description"
+            "photograph location"
+            "learnmore learnmore"
+    }
+
+    .discover img {
+        width: 300px;
+        margin: 0;
+        transition: all 2s;
+    }
+
+    .discover img:hover {
+        box-shadow: 0 0 35px var(--primary-color);
+        border-radius: 10px;
+        scale: 1.2;
+    }
 }

@@ -18,11 +18,11 @@
     <link rel="stylesheet" href="./styles/normalize.css">
     <link rel="stylesheet" href="./styles/small.css">
     <link rel="stylesheet" href="./styles/larger.css">
+    <link rel="stylesheet" href="./styles/largest.css">
     <script src="./scripts/date.js" defer></script>
     <script src="./scripts/navigation.js" defer></script>
     <script src="./scripts/darkscreen.js" defer></script>
-    <script type="module" src="./scripts/spotlight.mjs"></script>
-    <script type="module" src="./scripts/weather.mjs"></script>
+    <script type="module" src="./scripts/discover.mjs"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +47,10 @@
             <li><a href="./join.html">Join</a></li>
         </ul>
     </nav>
-    <main><h1>Discovery</h1></main>
+    <main class="discover">
+        <h1>Discovery</h1>
+        <p id="welcome"></p>
+    </main>
     <footer>
         <div class="contact">
             <p>Meridian Chamber of Commerce</p>

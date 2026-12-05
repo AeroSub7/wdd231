@@ -1,0 +1,9 @@
+@media (max-width: 1024px) and (min-width: 641px) {
+    .discover section {
+        grid-area:
+            "photograph name"
+            "photograph description"
+            "photograph location"
+            "learnmore learnmore"
+    }
+}
