@@ -45,7 +45,7 @@ const lastVisit = localStorage.getItem("lastvisit");
 const message = document.querySelector('#welcome');
 // milliseconds to days constant = 1000 ms/s * 60 s/m * 60 m/h * 24 h/day
 const msToDays = 86400000;
-if (!lastvisit) {
+if (!lastVisit) {
     localStorage.setItem("lastvisit", today);
     message.innerHTML = "Welcome! let us know if you have any questions.";
 }
