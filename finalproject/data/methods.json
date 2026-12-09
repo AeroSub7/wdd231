@@ -1,0 +1,43 @@
+{
+    "methods": [
+        {
+            "name": "Same Numerator Comparison",
+            "author": "Eric Johnson",
+            "source": "youtube",
+            "topic": [
+                "fractions",
+                "comparison"
+            ],
+            "date": 1796669037675,
+            "description": "When comparing fractions, change both fractions to have the same numerator. The fraction that than has the smaller digit in the denominator is the larger fraction.",
+            "example": "https://www.desmos.com/notebook/l2abp8rvbi/view",
+            "sourceurl": "https://www.youtube.com"
+        },
+        {
+            "name": "Percent to Fraction using Improper Fractions",
+            "author": "Eric Johnson",
+            "source": "Eric Johnson",
+            "topic": [
+                "fractions",
+                "percentages"
+            ],
+            "date": 1796669037675,
+            "description": "When given a mixed number percentage, first convert to an improper fraction. Than, multiply the denominator by 100 to get out of the percentage. Reduce if nesscary",
+            "example": "https://www.desmos.com/notebook/dicbupts6s/view",
+            "sourceurl": "./index.html"
+        },
+        {
+            "name": "Squaring Numbers that in 5",
+            "author": "Eric Johnson",
+            "source": "Mathnasium",
+            "topic": [
+                "exponents",
+                "magic"
+            ],
+            "date": 1796792759000,
+            "description": "When you want to square a # that ends in a 5, you take the other digits and multiply them by the digits +1 then put a 25 on the end to get the answer.",
+            "example": "https://www.desmos.com/notebook/8we1fcc8kc/view",
+            "sourceurl": "https://www.mathnasium.com/math-centers/meridian"
+        }
+    ]
+}

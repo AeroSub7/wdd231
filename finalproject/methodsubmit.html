@@ -9,7 +9,8 @@
     <meta name="description" content="The Method submit page for Magic Math Methods, built for WDD 231 class project.">
     <meta>
 
-    <script type="module" src="methods.mjs"></script>
+    <script type="module" src="./scripts/methods.mjs"></script>
+    <script type="module" src="./scripts/submit.mjs"></script>
 
     <link rel="stylesheet" href="./styles/normalize.css">
     <link rel="stylesheet" href="./styles/small.css">
@@ -22,22 +23,88 @@
         <button id="ham-btn" class="hamburger" aria-label="Navigation Menu"></button>
         <button id="dark-btn" class="moon" aria-label="Dark Mode">◐</button>
     </header>
-    <nav>
+    <nav class="navigation" id="nav-bar">
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="archive.html">Archive</a></li>
-            <li><a href="methodsubmit.html">New Method</a></li>
-            <li><a href="reviewmethod.html">Review Method</a></li>
+            <li class="current"><a href="methodsubmit.html">New Method</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="siteplan.html">Site Plan</a></li>
         </ul>
     </nav>
-    <main>
+    <main id="submit">
+        <!-- link to google drive: https://drive.google.com/drive/folders/1ifLuBU-fF3Jyj0tWtvOLFq_PtDCCK0Ow?usp=sharing -->
         <h1>Method Submit</h1>
+        <section>
+            <h2>New Method</h2>
+            <form action="./reviewmethod.html" method="get">
+                <label>First Name: <input type="text" name="first" id="first" autocomplete="given-name"
+                        placeholder="Joseph" required title="What is your First Name?"></label>
+                <label>Last Name: <input type="text" name="last" id="last" autocomplete="family-name"
+                        placeholder="Smith" title="What is your Last Name?"></label>
+                <label>Method Title:<input type="text" name="title" id="title" placeholder="Same fraction numerator"
+                        required title="Name of the Method."></label>
+
+                <label>Describe the Method:<textarea name="description" id="description"
+                        placeholder="Do this than this." required rows="4" cols="50"
+                        title="What is the method?"></textarea></label>
+                <label>Example use of Method:<input type="url" name="example" id="example"
+                        placeholder="https://www.desmos.com/notebook/l2abp8rvbi/view" required rows="4" cols="50"
+                        title="Use the method at least once. In the Desmos calculator."></input></label>
+                <label>Topics: <input type="text" name="topic" id="topic" placeholder="fractions,comparison" required
+                        title="Seperate each topic with a ',' and no space" pattern="[A-Za-z,]+"></label>
+                <label>Method Source:<input type="text" name="source" id="source" placeholder="youtube" required
+                        title="Where did you get the Method"></label>
+                <label>Link to source:<input type="url" name="website" id="website"
+                        placeholder="https://maththing.com"></label>
+                <input type="hidden" name="timestamp" id="timestamp" value="1/1/1">
+                <button type="submit">Review Method</button>
+            </form>
+        </section>
+        <section class="method">
+            <h2>Example Method</h2>
+        </section>
+
     </main>
     <footer>
         <p>©<span id="currentyear"></span> 🏭 Eric Johnson 🏭 Idaho, USA</p>
         <p id="lastModified"></p>
+        <!-- <math display="block">
+            <mrow>
+                <mi>x</mi>
+                <mo>=</mo>
+                <mfrac>
+                    <mrow>
+                        <mrow>
+                            <mo>−</mo>
+                            <mi>b</mi>
+                        </mrow>
+                        <mo>±</mo>
+                        <msqrt>
+                            <mrow>
+                                <msup>
+                                    <mi>b</mi>
+                                    <mn>2</mn>
+                                </msup>
+                                <mo>−</mo>
+                                <mrow>
+                                    <mn>4</mn>
+                                    <mo>⁢</mo>
+                                    <mi>a</mi>
+                                    <mo>⁢</mo>
+                                    <mi>c</mi>
+                                </mrow>
+                            </mrow>
+                        </msqrt>
+                    </mrow>
+                    <mrow>
+                        <mn>2</mn>
+                        <mo>⁢</mo>
+                        <mi>a</mi>
+                    </mrow>
+                </mfrac>
+            </mrow>
+        </math> -->
     </footer>
 </body>
 

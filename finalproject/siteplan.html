@@ -9,7 +9,7 @@
     <meta name="description" content="The Siteplan for Magic Math Methods, built for WDD 231 class project.">
     <meta>
 
-    <script type="module" src="methods.mjs"></script>
+    <script type="module" src="./scripts/methods.mjs"></script>
 
     <link rel="stylesheet" href="./styles/normalize.css">
     <link rel="stylesheet" href="./styles/small.css">
@@ -22,12 +22,11 @@
         <button id="ham-btn" class="hamburger" aria-label="Navigation Menu"></button>
         <button id="dark-btn" class="moon" aria-label="Dark Mode">◐</button>
     </header>
-    <nav>
+    <nav class="navigation" id="nav-bar">
         <ul>
-            <li><a href="index.html">Home</a></li>
+            <li class="current"><a href="index.html">Home</a></li>
             <li><a href="archive.html">Archive</a></li>
             <li><a href="methodsubmit.html">New Method</a></li>
-            <li><a href="reviewmethod.html">Review Method</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="siteplan.html">Site Plan</a></li>
         </ul>
@@ -63,6 +62,10 @@
                 to contact author if they want to contribute to the website in design or other ideas to make math easier
                 for everyone.</p>
             <img src="" alt="">
+        </section>
+        <section>
+            <h2>Homework</h2>
+            <p>The website main name is Magic Math Methods</p>
         </section>
         <footer>
             <p>©<span id="currentyear"></span> 🏭 Eric Johnson 🏭 Idaho, USA</p>

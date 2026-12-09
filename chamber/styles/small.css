@@ -71,12 +71,10 @@ main button {
 
 .hamburger::before {
     content: "\2630";
-
 }
 
 .hamburger.show::before {
     content: "\00d7";
-
 }
 
 .moon {
@@ -92,12 +90,12 @@ main button {
     font-size: 1.5rem;
 }
 
-.navigation.show {
+.navigation .show {
     display: block;
 }
 
 nav {
-    background-color: var(--background-color);
+    background-color: var(--secondary-background-color);
     padding: .5rem;
 }
 
@@ -105,6 +103,7 @@ nav ul {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     list-style: none;
     color: var(--primary-color);
 }

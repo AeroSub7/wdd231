@@ -9,7 +9,8 @@
     <meta name="description" content="The Homepage for Magic Math Methods, built for WDD 231 class project.">
     <meta>
 
-    <script type="module" src="methods.mjs"></script>
+    <script type="module" src="./scripts/methods.mjs"></script>
+    <script type="module" src="./scripts/home.mjs"></script>
 
     <link rel="stylesheet" href="./styles/normalize.css">
     <link rel="stylesheet" href="./styles/small.css">
@@ -22,18 +23,32 @@
         <button id="ham-btn" class="hamburger" aria-label="Navigation Menu"></button>
         <button id="dark-btn" class="moon" aria-label="Dark Mode">◐</button>
     </header>
-    <nav>
+    <nav class="navigation" id="nav-bar">
         <ul>
-            <li><a href="index.html">Home</a></li>
+            <li class="current"><a href="index.html">Home</a></li>
             <li><a href="archive.html">Archive</a></li>
             <li><a href="methodsubmit.html">New Method</a></li>
-            <li><a href="reviewmethod.html">Review Method</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="siteplan.html">Site Plan</a></li>
         </ul>
     </nav>
-    <main>
+    <main id="home">
         <h1>Home</h1>
+        <section class="purpose">
+            <h2>The Purpose</h2>
+            <p>Math or maths are there to help people understand the world around them. The way we do math is something
+                that can vary between people, a way that works for one person may not come naturally for another. These
+                websites are meant to try to orginize different methods to do math, even if some of those methods seem
+                magical.</p>
+        </section>
+        <section class="method">
+            <h2>Math methods</h2>
+        </section>
+        <section class="join">
+            <h2>Join in</h2>
+            <p>To make this work it needs to be a database of methods from many people. I know many methods but do not
+                know everything, you can contribute to help others gain more tools to help in their lives.</p>
+        </section>
     </main>
     <footer>
         <p>©<span id="currentyear"></span> 🏭 Eric Johnson 🏭 Idaho, USA</p>
