@@ -22,7 +22,6 @@ function sourcesCard() {
             next.classList.add("clickme");
             next.addEventListener('click', () => {
                 methodShow(method);
-
             });
             const className = method.source.toLowerCase().replaceAll(" ", "-");
             card.classList.add(className);
@@ -31,10 +30,12 @@ function sourcesCard() {
             sourcesplace.appendChild(card);
         }
         else {
-            let sourceList = document.querySelector(`.${method.source}`);
+            const className = method.source.toLowerCase().replaceAll(" ", "-");
+            let sourceList = document.querySelector(`.${className}`);
             let next = document.createElement('li');
 
             next.textContent = `Method: ${method.name}`;
+            next.classList.add("clickme");
             next.addEventListener('click', () => {
                 methodShow(method);
             });
