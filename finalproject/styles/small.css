@@ -185,6 +185,19 @@ textarea {
     width: 280px;
 }
 
+input:required {
+    border-left-color: #d70000;
+}
+
+input:focus {
+    border-left-color: var(--background-color);
+    outline: none;
+}
+
+input:required:valid {
+    border-left-color: var(--primary-color);
+}
+
 main img {
     display: block;
     width: 91%;
