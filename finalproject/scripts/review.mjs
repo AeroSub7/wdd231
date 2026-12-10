@@ -9,6 +9,15 @@ const methodInfo = new URLSearchParams(window.location.search);
 let data = await getMethodData();
 methodCard(data.methods[1], methodPlace);
 
+const example = document.createElement('img');
+example.setAttribute("src", "./images/examplemethod.webp");
+example.setAttribute("alt", "Desmos Method Example");
+example.setAttribute("wdith", 350);
+example.setAttribute("height", 470);
+example.setAttribute("loading", "lazy");
+
+methodPlace.appendChild(example);
+
 
 function newMethod(info) {
     let topicsPre = info.get("topic").split(",");
@@ -38,6 +47,7 @@ addButton.addEventListener("click", (event) => {
     instructions.innerHTML = `Copy the Data below and upload it to <a href="https://drive.google.com/drive/folders/1ifLuBU-fF3Jyj0tWtvOLFq_PtDCCK0Ow?usp=sharing">Magic Math Methods Google Drive</a> for final review before it is added.`;
     methodReview.appendChild(instructions);
     methodReview.appendChild(methodData);
+
 })
 methodReview.appendChild(addButton);
 

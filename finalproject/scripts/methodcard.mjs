@@ -28,10 +28,24 @@ export function methodCard(method, place) {
 };
 
 export async function getMethodData() {
-    const response = await fetch("./data/methods.json");
-    const data = await response.json();
-    // console.table(data.methods);
-    return data;
+    // const response = await fetch();
+    // const data = await response.json();
+    // // console.table(data.methods);
+    // return data;
+
+    try {
+        const response = await fetch("./data/methods.json");
+        if (response.ok) {
+            const data = await response.json();
+            // console.log(data);
+            return data;
+        }
+        else {
+            throw new Error(`request failed with status ${response.status}`);
+        }
+    } catch (error) {
+        console.error(error);
+    }
 };
 
 // export async function addMethodDate(data) {

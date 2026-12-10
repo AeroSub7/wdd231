@@ -42,13 +42,41 @@
     }
 
 
-    #submit {
+    #submit,
+    #review-page {
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
 
-    #submit h1 {
+    #submit h1,
+    #review-page h1 {
         grid-column: 1/3;
+    }
+
+    #archive {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+    }
+
+    #archive h1 {
+        grid-column: 1/3;
+    }
+
+    #archive #method {
+        grid-column: 1/3;
+        display: grid;
+
+    }
+
+    #sources {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        grid-gap: 5px;
+        align-items: center;
+    }
+
+    #sources h2 {
+        grid-column: 1/-1;
     }
 
 }

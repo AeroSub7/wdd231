@@ -7,9 +7,9 @@
     <title>Magic Math Methods | About</title>
     <meta name="author" content="Eric johnson">
     <meta name="description" content="The About page for Magic Math Methods, built for WDD 231 class project.">
-    <meta>
 
     <script type="module" src="./scripts/methods.mjs"></script>
+    <script type="module" src="./scripts/about.mjs"></script>
 
     <link rel="stylesheet" href="./styles/normalize.css">
     <link rel="stylesheet" href="./styles/small.css">
@@ -32,8 +32,20 @@
         </ul>
     </nav>
     </nav>
-    <main>
+    <main id="about">
         <h1>About</h1>
+        <section>
+            <h2>Founder</h2>
+            <p>These pages were started by Eric Johnson as a final project for his WDD 231 - Web Frontend Development
+                class. I hope that math methods might always be shared so everyone can benfit.</p>
+        </section>
+        <section id="sources">
+            <h2>Sources</h2>
+        </section>
+        <dialog id="showmethod">
+            <button id="close">X</button>
+        </dialog>
+        <dialog id="holding"></dialog>
     </main>
     <footer>
         <p>©<span id="currentyear"></span> 🏭 Eric Johnson 🏭 Idaho, USA</p>
