@@ -6,7 +6,7 @@ const statsPlace = document.querySelector('#stats');
 const allButton = document.querySelector('#all');
 
 // Add topic if there is a new topic in method here.
-const topics = ['fractions', 'comparison', 'percentages', 'exponents', 'magic'];
+const topics = ['fractions', 'comparison', 'percentages', 'exponents', 'magic', 'multiplication'];
 
 topics.forEach(topic => {
     topicButton(topic)

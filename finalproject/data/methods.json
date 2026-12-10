@@ -38,6 +38,19 @@
             "description": "When you want to square a # that ends in a 5, you take the other digits and multiply them by the digits +1 then put a 25 on the end to get the answer.",
             "example": "https://www.desmos.com/notebook/8we1fcc8kc/view",
             "sourceurl": "https://www.mathnasium.com/math-centers/meridian"
+        },
+        {
+            "name": "Multiplying by 99",
+            "author": "Eric Johnson",
+            "source": "Mathnasium",
+            "topic": [
+                "multiplication",
+                "magic"
+            ],
+            "date": 1796931522000,
+            "description": "When multiplying by 99 you can think of it as 100 and -1. Multiply both by the other number and than add together to get result.",
+            "example": "https://www.desmos.com/notebook/gooabqri21/view",
+            "sourceurl": "https://www.mathnasium.com/math-centers/meridian"
         }
     ]
 }
