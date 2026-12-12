@@ -228,6 +228,7 @@ main img {
 
 #archive button:hover {
     cursor: pointer;
+    background-color: var(--background-color);
 }
 
 #topics {
