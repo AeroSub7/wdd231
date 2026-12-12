@@ -226,6 +226,10 @@ main img {
     grid-column: 1 / -1;
 }
 
+#archive button:hover {
+    cursor: pointer;
+}
+
 #topics {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
